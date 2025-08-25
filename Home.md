@@ -4,5 +4,5 @@ This is a small, standalone badge system in PHP that doesn't require Redis, Dock
 
 It currently offers:
 * **Static badges:** which can be statically assigned with custom text
-* **Dynamic badges:** which can retrieve and display various values ​​from your Github repositories
+* **Dynamic badges:** which can retrieve and display various values from your Github repositories
 * **Icon badges:** which display a previously uploaded SVG in the label field and a custom text in the message field
