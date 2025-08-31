@@ -4,10 +4,10 @@
  Function of dynamic Github links
 
 - [URL Aufbau](#url-aufbau)
-- [URL input](#url-input)
+- [URL input](#url-structure)
 - [Metrics](#metrics)
 
-## URL Aufbau
+## URL structure
 `/git/{owner}/{repo}/{metric}/{style}/{icon}-{iconColor}/{lag}/{backgroundColorMessage}-{textColorMessage}/{backgroundLabelColor}-{textColorLabel}`
 
 | Beispiel | Ausgabe |
