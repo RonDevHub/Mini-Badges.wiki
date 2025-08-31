@@ -1,3 +1,3 @@
-- [URL Aufbau](#url-aufbau)
+- [Github](Github-Links)
 - [URL input](#url-input)
 - [Metrics](#metrics)
