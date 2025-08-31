@@ -3,8 +3,8 @@
 
  Function of dynamic Github links
 
-- [URL Aufbau](#url-aufbau)
-- [URL input](#url-structure)
+- [URL Aufbau](#url-structure)
+- [URL input](#url-input)
 - [Metrics](#metrics)
 
 ## URL structure
