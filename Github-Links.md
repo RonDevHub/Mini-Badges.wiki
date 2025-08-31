@@ -1,7 +1,7 @@
 > **⚠️ Hinweis:**
 > Dieser Download enthält **keine** Icons. Lege deine SVGs (mit `fill="currentColor"`) in `icons/` ab, z.B. `icons/star.svg`. Dann `/star/` nutzen.
 
-### Function of dynamic Github links
+ Function of dynamic Github links
 
 - [URL Aufbau](#url-aufbau)
 - [URL input](#url-input)
