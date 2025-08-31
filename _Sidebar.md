@@ -2,4 +2,4 @@
 - [URL input](#url-input)
 - [Metrics](#metrics)
 
-<img src="https://mini-badges.rondevhub.de/git/RonDevHub/Mini-Badges/release">
+[![Alt-Text](https://mini-badges.rondevhub.de/icon/hearts-red/Sponsor_me/flat)](https://github.com/sponsors/RonDevHub)
