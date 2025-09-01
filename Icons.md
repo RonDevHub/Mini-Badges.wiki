@@ -72,7 +72,7 @@ You can choose the same styles as for static badges:
 
 ---
 
-## ⚙️ URL Encoding & Special Characters
+## ⚙️ URL Encoding and Special Characters
 
 - `_` (underscore) → **space**  
   `icon/github/Hello_World-0B7DBE-fff/flat` → **Hello World**
