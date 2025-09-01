@@ -30,13 +30,14 @@
 | `issues` | Anzeige der Issues eines Repos | <img src="https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Issues">|
 | `issues_all` | Anzeige aller Issues aller öffentlichen Respos | <img src="https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Issues_(All)">|
 | `top_language` | Anzeige der Top Sprache eines Repos | <img src="https://mini-badges.rondevhub.de/icon/*/PHP/flat/Top_language">|
-| `top_language_count-2` | Anzeige der Top 2 Sprachen des Respos, mit `-3` Top 3 Sprachen usw. | <img src="https://mini-badges.rondevhub.de/icon/*/PHP_94_HTML_6/flat/Top_languages">|
-| `top_languages_all-2` | Anzeige der Top 2 Sprachen des Benutzers, mit `-3` Top 3 Sprachen usw. ohne `-` Standardwert 1 | <img src="https://mini-badges.rondevhub.de/icon/*/PHP_94_HTML_6/flat/Top_languages_(All)">|
+| `top_language_count-2` | Anzeige der Top Sprachen des Respos<br>mit `-2` Top 2 Sprachen usw.<br>Standard `top_language_count` eine Sprache| <img src="https://mini-badges.rondevhub.de/icon/*/PHP_94_HTML_6/flat/Top_languages">|
+| `top_languages_all-2` | Anzeige der Top Sprachen aller öffentlicher Repos<br>mit `-2` Top 2 Sprachen usw.<br>ohne `-` Standardwert 1 | <img src="https://mini-badges.rondevhub.de/icon/*/PHP_94_HTML_6/flat/Top_languages_(All)">|
 | `created_at` | Datum der Erstellung des Resos | <img src="https://mini-badges.rondevhub.de/icon/*/2024--08--25/flat/Created">|
 | `size` | Datum der Erstellung des Resos | <img src="https://mini-badges.rondevhub.de/icon/*/154_kb/flat/Size">|
 | `size_all` | Datum der Erstellung des Resos | <img src="https://mini-badges.rondevhub.de/icon/*/4.5k_kb/flat/Size_(All)">|
 | `pushed_at` | Letzter Push des Resos | <img src="https://mini-badges.rondevhub.de/icon/*/2025--07--13/flat/Last_push">|
 | `pushed_at-info` | Letzter Push des Resos & Zeilen hinzugefügt, Zeilen gelöscht | <img src="https://mini-badges.rondevhub.de/icon/*/2024--08--25_+1_--1/flat/Last_push_info">|
+| `pushed` | Anzahl der Pushs des Repos | <img src="https://mini-badges.rondevhub.de/icon/*/20/flat/Pushed">|
 
 
 
