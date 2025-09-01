@@ -1,7 +1,7 @@
 # 🏷️ Static Badges
 
 Static badges are the simplest type of badges you can generate with this system.  
-They don’t require any external API requests (like GitHub) and are fully customizable through URL parameters.
+They don't require any external API requests (like GitHub) and are fully customizable through URL parameters.
 
 ---
 
@@ -120,4 +120,4 @@ Here are some example static badges you can directly test:
 
 ---
 
-✨ That’s it! You now have full control over static badges 🎉
+✨ That's it! You now have full control over static badges 🎉
