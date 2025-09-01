@@ -6,6 +6,9 @@ Statics Badges<br>
 [🔹 URL Pattern](Statics#-url-pattern)<br>
 [🎨 Styles](Statics#-styles)<br>
 [⚙️ URL Encoding](Statics#-url-encoding-and-special-characters)<br>
+[✅ Quick Summary](Statics#-quick-summary)<br>
+[🖼️ Showcase](Statics#-showcase)<br>
+[Cheat Sheet](Statics#-cheat-sheet)
 Icon Badges<br>
 Dynamische Badge<br>
 [Github](Github-Links)<br>
