@@ -8,15 +8,15 @@
 - [Metrics](#metrics)
 
 ## URL structure
-`/git/{owner}/{repo}/{metric}/{style}/{icon}-{iconColor}/{lag}/{backgroundColorMessage}-{textColorMessage}/{backgroundLabelColor}-{textColorLabel}`
+`/github/{owner}/{repo}/{metric}/{style}/{icon}-{iconColor}/{lag}/{backgroundColorMessage}-{textColorMessage}/{backgroundLabelColor}-{textColorLabel}`
 
 | Beispiel | Ausgabe |
 | --- | --- |
-|`/git/{owner}/{repo}/forks/flat/codefork-white/de/green-black/146eb4-white` | <img src="https://mini-badges.rondevhub.de/icon/codefork-white/1k-green-black/flat/Forks-146eb4-white"> |
+|`/github/{owner}/{repo}/forks/flat/codefork-white/de/green-black/146eb4-white` | <img src="https://mini-badges.rondevhub.de/icon/codefork-white/1k-green-black/flat/Forks-146eb4-white"> |
 ##  URL input
 | URL input                | Badge output    |  Beispiel URL | Ausgabe |
 | :-----------             | :------------   | :----------- | :----------- |
-| Star (asterisk) `*`      | Placeholder Default Value| `/git/{owner}/{repo}/forks/flat/codefork-white/*/green-black/*-white` | <img src="https://mini-badges.rondevhub.de/icon/codefork-white/1k-green-black/flat/Forks-*-white"> |
+| Star (asterisk) `*`      | Placeholder Default Value| `/github/{owner}/{repo}/forks/flat/codefork-white/*/green-black/*-white` | <img src="https://mini-badges.rondevhub.de/icon/codefork-white/1k-green-black/flat/Forks-*-white"> |
 ## Metrics
 | Metrics | Output | Ausgabe |
 | :-------: | :------- | :--------: |
