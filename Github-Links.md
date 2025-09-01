@@ -18,7 +18,7 @@
 | :-----------             | :------------   | :----------- | :----------- |
 | Star (asterisk) `*`      | Placeholder Default Value| `/github/{owner}/{repo}/forks/flat/codefork-white/*/green-black/*-white` | <img src="https://mini-badges.rondevhub.de/icon/codefork-white/1k-green-black/flat/Forks-*-white"> |
 ## Metrics
-| Metrics | Output | Ausgabe |
+| Metrics | Output | Ausgabe<br><small>(Ausgaben der Badge sind nicht real<br>und dienen nur zur Vorschau)</small>|
 | :-------: | :------- | :--------: |
 | `stars` | Anzahl der Sterne eines Repros | <img src="https://mini-badges.rondevhub.de/icon/*/28/flat/Stars">|
 | `stars_all` | Anzahl aller Sterne aller öffentlichen Repos | <img src="https://mini-badges.rondevhub.de/icon/*/603/flat/Stars_(All)">|
@@ -38,6 +38,10 @@
 | `pushed_at` | Letzter Push des Resos | <img src="https://mini-badges.rondevhub.de/icon/*/2025--07--13/flat/Last_push">|
 | `pushed_at-info` | Letzter Push des Resos & Zeilen hinzugefügt, Zeilen gelöscht | <img src="https://mini-badges.rondevhub.de/icon/*/2024--08--25_+1_--1/flat/Last_push_info">|
 | `pushed` | Anzahl der Pushs des Repos | <img src="https://mini-badges.rondevhub.de/icon/*/20/flat/Pushed">|
+| `pushed_all` | Anzahl der Pushs aller öffentlicher Repos | <img src="https://mini-badges.rondevhub.de/icon/*/90/flat/Pushed_(All)">|
+| `pushed_at_all` | Datum des letzten Pushs aller öffentlicher Repos | <img src="https://mini-badges.rondevhub.de/icon/*/2025--09--01/flat/Last_push_(All)">|
+| `pushed_at_all-info` | Letzter Push aller öffentlicher Repos, mit Datum und Angaben zu hinzugefügten und gelöschten Zeilen | <img src="https://mini-badges.rondevhub.de/icon/*/2025--09--01_+1_--1/flat/Last_push_info_(All)">|
+
 
 
 
