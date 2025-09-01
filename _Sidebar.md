@@ -1,8 +1,8 @@
 [Home](Home)<br>
 [Installation](Installation)<br>
 [Styles](Styles)<br>
-Static Badges<br>
-[🏷️ Static Badges](Github-Links#-static-badges)<br>
+Statics Badges<br>
+[🏷️ Statics Badges](Statics#-static-badges)<br>
 Dynamische Badge<br>
 [Github](Github-Links)<br>
 -- [URL structure](Github-Links#url-structure)<br>
