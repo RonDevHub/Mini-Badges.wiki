@@ -1,5 +1,6 @@
 [Home](Home)<br>
 [Installation](Installation)<br>
+[Styles](Styles)<br>
 Static Badges<br>
 [Github](Github-Links)<br>
 -- [URL structure](Github-Links#url-structure)<br>
