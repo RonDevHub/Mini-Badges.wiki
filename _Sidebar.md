@@ -3,6 +3,9 @@
 [Styles](Styles)<br>
 Statics Badges<br>
 [🏷️ Statics Badges](Statics#-static-badges)<br>
+[🔹 URL Pattern](Statics#-url-pattern)<br>
+[🎨 Styles](Statics#-styles)<br>
+[⚙️ URL Encoding & Special Characters](Statics#-url-encoding--special-characters)<br>
 Dynamische Badge<br>
 [Github](Github-Links)<br>
 -- [URL structure](Github-Links#url-structure)<br>
