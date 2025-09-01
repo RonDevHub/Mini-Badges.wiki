@@ -40,7 +40,18 @@
 | `pushed` | Anzahl der Pushs des Repos | <img src="https://mini-badges.rondevhub.de/icon/*/20/flat/Pushed">|
 | `pushed_all` | Anzahl der Pushs aller öffentlicher Repos | <img src="https://mini-badges.rondevhub.de/icon/*/90/flat/Pushed_(All)">|
 | `pushed_at_all` | Datum des letzten Pushs aller öffentlicher Repos | <img src="https://mini-badges.rondevhub.de/icon/*/2025--09--01/flat/Last_push_(All)">|
-| `pushed_at_all-info` | Letzter Push aller öffentlicher Repos, mit Datum und Angaben zu hinzugefügten und gelöschten Zeilen | <img src="https://mini-badges.rondevhub.de/icon/*/2025--09--01_+1_--1/flat/Last_push_info_(All)">|
+| `pushed_at_all-info` | Letzter Push aller öffentlicher Repos,<br>mit Datum und Angaben zu hinzugefügten und gelöschten Zeilen | ![Latest Push Info](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/pushed_at_all-info "Latest Push Info")|
+| `last_commit` | Datum des letzten Commits des Repos | ![Latest Commit](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/last_commit "Latest Commit")|
+| `commits` | Anzahl der Commits des Repos | ![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits "Commits Repo")|
+| `commits_all` | Anzahl aller Commits der öffentlichen Repos | ![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits_all "Commits All")|
+| `commits_stat` | Commits Statistik Anzahl:<br>ohne`-` Standart täglich<br>`-week` wöchentlich<br>`month` monatlich<br>`year` jährlich<br>`-all` Gesamtstatistik | <br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits_stat "Commits All")<br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits_stat-week "Commits All")<br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits_stat-month "Commits All")<br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits_stat-year "Commits All")<br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits_stat-all "Commits All")|
+| `pushes_stat` | Pushes Statistik Anzahl:<br>ohne`-` Standart täglich<br>`-week` wöchentlich<br>`month` monatlich<br>`year` jährlich<br>`-all` Gesamtstatistik | <br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/pushes_stat "Commits All")<br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/pushes_stat-week "Commits All")<br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/pushes_stat-month "Commits All")<br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/pushes_stat-year "Commits All")<br>![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/pushes_stat-all "Commits All")|
+| `release` | Ausgabe des letzten Releases des Repos | ![Latest Release](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/release "Latest Release")|
+| `releases` | Anzahl der Releases des Repos | ![Releases](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/releases "Releases")|
+| `releases_all` | Anzah der Releases der öffentlichen Repos | ![Releases](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/releases_all "Releases")|
+| `watchers` | Anzahl der Watchers des Repos | ![Watchers](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/watchers "Watchers")|
+| `watchers_all` | Anzahl der Watchers aller öffentlichen Repos | ![Watchers All](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/watchers_all "Watchers All")|
+
 
 
 
