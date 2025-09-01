@@ -60,7 +60,7 @@ You can choose between different badge styles, similar to **Shields.io**.
 
 ---
 
-## ⚙️ URL Encoding & Special Characters
+## ⚙️ URL Encoding and Special Characters
 
 - Use `_` (underscore) to represent a **space**:  
   `static/Hello_World-555-fff/Badge-0B7DBE-fff/flat`  
