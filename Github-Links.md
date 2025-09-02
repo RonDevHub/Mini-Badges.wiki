@@ -54,8 +54,4 @@
 | `watchers` | Anzahl der Watchers des Repos | ![Watchers](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/watchers "Watchers")|
 | `watchers_all` | Anzahl der Watchers aller öffentlichen Repos | ![Watchers All](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/watchers_all "Watchers All")|
 | `repos_count` | Anzahl der öffentlichen Repos | ![Watchers All](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/repos_count "Watchers All")|
-
-
-
-
-
+| `prs`| Anzahl der Pull Requests:<br>ohne `_` Anzahl des Repos<br> `_all` aller Repos<br>`_merged` merged des Repos<br>`_merged_all` alle merged Pull Requests |  |
