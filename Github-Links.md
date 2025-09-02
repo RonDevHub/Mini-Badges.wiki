@@ -22,10 +22,8 @@
 | :-------: | :------- | :-------- |
 | `stars` | Anzahl der Sterne eines/aller Repros<br>Standard des angegebenen Repos<br>`-all` aller öffentlicher Repos | <br>![Stars](https://mini-badges.rondevhub.de/icon/*/28/flat/Stars "Stars")<br>![Stars All](https://mini-badges.rondevhub.de/icon/*/603/flat/Stars_(All) "Stars All") |
 | `license` | Anzeige der Lizenz des Repos | <img src="https://mini-badges.rondevhub.de/icon/*/MIT/flat/License">|
-| `forks` | Anzeige der Forks des Repos | <img src="https://mini-badges.rondevhub.de/icon/*/6/flat/Forks">|
-| `forks_all` | Anzeige aller Forks des Benutzers | <img src="https://mini-badges.rondevhub.de/icon/*/256/flat/Forks_(All)">|
-| `downloads` | Anzeige der Downloads des Respos | <img src="https://mini-badges.rondevhub.de/icon/*/698/flat/Downloads">|
-| `downloads_all` | Anzeige aller Downloads aller öffentlichen Respos | <img src="https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Downloads_(All)">|
+| `forks` | Anzeige der Forks eines/aller Repos<br>Standard des angegebenen Repos<br>`-all` aller öffentlichen Repos | <br>![Forks](https://mini-badges.rondevhub.de/icon/*/6/flat/Forks "Forks")<br>![Forks All](https://mini-badges.rondevhub.de/icon/*/256/flat/Forks_(All) "Forks All") |
+| `downloads` | Anzeige der Downloads des/aller Respos<br>Standard, Anzahl aller Downloads des Repos<br>`-latest` Anzahl Downloads des aktuellsten Releases<br>`-all` Alle Downloads der öffentlichen Repos | <br>![Downloads](https://mini-badges.rondevhub.de/icon/*/698/flat/Downloads "Downloads")<br>![Downloads Latest](https://mini-badges.rondevhub.de/icon/*/254/flat/Downloads_Latest_Release "Downloads Latest")<br>![Downloads All](https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Downloads_(All) "Downloads All") |
 | `issues` | Anzeige der Issues eines Repos | <img src="https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Issues">|
 | `issues_all` | Anzeige aller Issues aller öffentlichen Respos | <img src="https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Issues_(All)">|
 | `top_language` | Anzeige der Top Sprache eines Repos | <img src="https://mini-badges.rondevhub.de/icon/*/PHP/flat/Top_language">|
