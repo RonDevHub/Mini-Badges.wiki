@@ -20,8 +20,7 @@
 ## Metrics
 | Metrics | Output | Ausgabe<br><small>(Ausgaben der Badge sind nicht real<br>und dienen nur zur Vorschau)</small>|
 | :-------: | :------- | :-------- |
-| `stars` | Anzahl der Sterne eines Repros | <img src="https://mini-badges.rondevhub.de/icon/*/28/flat/Stars">|
-| `stars_all` | Anzahl aller Sterne aller öffentlichen Repos | <img src="https://mini-badges.rondevhub.de/icon/*/603/flat/Stars_(All)">|
+| `stars` | Anzahl der Sterne eines/aller Repros<br>Standard des angegebenen Repos<br>`-all` aller öffentlicher Repos | <br>![Stars](https://mini-badges.rondevhub.de/icon/*/28/flat/Stars "Stars")<br>![Stars All](https://mini-badges.rondevhub.de/icon/*/603/flat/Stars_(All) "Stars All") |
 | `license` | Anzeige der Lizenz des Repos | <img src="https://mini-badges.rondevhub.de/icon/*/MIT/flat/License">|
 | `forks` | Anzeige der Forks des Repos | <img src="https://mini-badges.rondevhub.de/icon/*/6/flat/Forks">|
 | `forks_all` | Anzeige aller Forks des Benutzers | <img src="https://mini-badges.rondevhub.de/icon/*/256/flat/Forks_(All)">|
