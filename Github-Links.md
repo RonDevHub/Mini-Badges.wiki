@@ -53,6 +53,7 @@
 | `releases_all` | Anzah der Releases der öffentlichen Repos | ![Releases](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/releases_all "Releases")|
 | `watchers` | Anzahl der Watchers des Repos | ![Watchers](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/watchers "Watchers")|
 | `watchers_all` | Anzahl der Watchers aller öffentlichen Repos | ![Watchers All](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/watchers_all "Watchers All")|
+| `repos_count` | Anzahl der öffentlichen Repos | ![Watchers All](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/repos_count "Watchers All")|
 
 
 
