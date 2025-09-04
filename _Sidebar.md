@@ -1,4 +1,4 @@
-# 📚 Mini-Badges Wiki
+## 📚 Mini-Badges Wiki
 
 ## 🏠 Basics
 - [🏡 Home](Home)  
@@ -30,7 +30,7 @@
 
 ---
 
-## 🔄 Dynamic (GitHub) Badges
+## 🔄 (GitHub) Badges
 - [🐙 GitHub Badge](Github-Links)  
 - [🔹 URL Structure](Github-Links#-url-structure)  
 - [⚙️ URL Input](Github-Links#-url-input)  
