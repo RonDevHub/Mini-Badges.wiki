@@ -1,30 +1,42 @@
-[Home](Home)<br>
-[Installation](Installation)<br>
-[Styles](Styles)
+# 📚 Mini-Badges Wiki
 
-Statics Badges<br>
-[🏷️ Statics Badges](Statics#-static-badges)<br>
-[🔹 URL Pattern](Statics#-url-pattern)<br>
-[🎨 Styles](Statics#-styles)<br>
-[⚙️ URL Encoding](Statics#-url-encoding-and-special-characters)<br>
-[✅ Quick Summary](Statics#-quick-summary)<br>
-[🖼️ Showcase](Statics#-showcase)<br>
-[📑 Cheat Sheet](Statics#-cheat-sheet)
+## 🏠 Basics
+- [🏡 Home](Home)  
+- [⚙️ Installation](Installation)  
+- [🎨 Styles](Styles)  
 
-Icon Badges<br>
-[🖼️ Icons](Icons#-icon-badges)<br>
-[🔹 URL Pattern](Icons#-url-pattern)<br>
-[📋 Examples](Icons#-examples)<br>
-[🎨 Styles](Icons#-styles)<br>
-[⚙️ URL Encoding](Icons#-url-encoding-and-special-characters)<br>
-[✅ Quick Summary](Icons#-quick-summary)<br>
-[🖼️ Showcase](Icons#-showcase)<br>
-[📑 Cheat Sheet](Icons#-cheat-sheet)
+---
 
-Dynamic Badge<br>
-[🏷️ Github Badge](Github-Links)<br>
-[🔹 URL structure](Github-Links#-url-structure)<br>
-[⚙️URL input](Github-Links#-url-input)<br>
-[🪄 Metrics](Github-Links#-metrics)<br>
+## 🏷️ Static Badges
+- [🏷️ Overview](Statics#-static-badges)  
+- [🔹 URL Pattern](Statics#-url-pattern)  
+- [🎨 Styles](Statics#-styles)  
+- [⚙️ URL Encoding](Statics#-url-encoding-and-special-characters)  
+- [✅ Quick Summary](Statics#-quick-summary)  
+- [🖼️ Showcase](Statics#-showcase)  
+- [📑 Cheat Sheet](Statics#-cheat-sheet)  
 
-[![Alt-Text](https://mini-badges.rondevhub.de/icon/hearts-red/Sponsor_me/flat)](https://github.com/sponsors/RonDevHub)
+---
+
+## 🖼️ Icon Badges
+- [🖼️ Overview](Icons#-icon-badges)  
+- [🔹 URL Pattern](Icons#-url-pattern)  
+- [📋 Examples](Icons#-examples)  
+- [🎨 Styles](Icons#-styles)  
+- [⚙️ URL Encoding](Icons#-url-encoding-and-special-characters)  
+- [✅ Quick Summary](Icons#-quick-summary)  
+- [🖼️ Showcase](Icons#-showcase)  
+- [📑 Cheat Sheet](Icons#-cheat-sheet)  
+
+---
+
+## 🔄 Dynamic (GitHub) Badges
+- [🐙 GitHub Badge](Github-Links)  
+- [🔹 URL Structure](Github-Links#-url-structure)  
+- [⚙️ URL Input](Github-Links#-url-input)  
+- [🪄 Metrics](Github-Links#-metrics)  
+
+---
+
+## ❤️ Support
+[![Sponsor Me](https://mini-badges.rondevhub.de/icon/hearts-red/Sponsor_me/flat)](https://github.com/sponsors/RonDevHub) <a href="https://www.buymeacoffee.com/RonDev" target="_blank">![Buy me a coffee](https://mini-badges.rondevhub.de/icon/cuptogo/Buy_me_a_Coffee-c1d82f-222/flat)</a>  <a href='https://ko-fi.com/U6U31EV2VS' target='_blank'>![Buy me a coffee](https://mini-badges.rondevhub.de/icon/cuptogo/ko--fi.com-c1d82f-222/flat)</a>
