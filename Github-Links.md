@@ -56,16 +56,8 @@ You can use special placeholders for flexibility:
 | `created_at` | Repo creation date | <img src="https://mini-badges.rondevhub.de/icon/*/2024--08--25/flat/Created" alt="Repo Created Date" title="Repo Created"> |
 | `size` | Repo size in KB | <img src="https://mini-badges.rondevhub.de/icon/*/154_kb/flat/Size" alt="Repo Size" title="Repo Size"> |
 | `size_all` | Total repo sizes (all repos) | <img src="https://mini-badges.rondevhub.de/icon/*/4.5k_kb/flat/Size_(All)" alt="Repo Size All" title="Size All"> |
-| `pushed_at` | Last push date | <img src="https://mini-badges.rondevhub.de/icon/*/2025--07--13/flat/Last_push" alt="Last Push Date" title="Last Push"> |
-| `pushed_at-info` | Last push + lines added/deleted | <img src="https://mini-badges.rondevhub.de/icon/*/2024--08--25_+1_--1/flat/Last_push_info" alt="Last Push Info" title="Push Info"> |
-| `pushed` | Push count | <img src="https://mini-badges.rondevhub.de/icon/*/20/flat/Pushed" alt="Pushed Count" title="Pushes"> |
-| `pushed_all` | Push count across all repos | <img src="https://mini-badges.rondevhub.de/icon/*/90/flat/Pushed_(All)" alt="Pushes All" title="All Pushes"> |
-| `pushed_at_all` | Last push across all repos | <img src="https://mini-badges.rondevhub.de/icon/*/2025--09--01/flat/Last_push_(All)" alt="Last Push All" title="Last Push All"> |
-| `last_commit` | Last commit date | ![Last Commit](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/last_commit "Latest Commit") |
-| `commits` | Commit count of repo | ![Commits Repo](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits "Commits Repo") |
-| `commits_all` | Commit count across all repos | ![Commits All](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits_all "Commits All") |
-| `commits_stat` | Commit stats (`-week`, `-month`, `-year`, `-all`) | ![Commits Stat](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commits_stat-week "Commit Stats All") |
-| `pushes_stat` | Push stats (`-week`, `-month`, `-year`, `-all`) | ![Push Stats](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/pushes_stat-week "Push Stats All") |
+| `push` | Number of pushes (`-date`, `time`, `-datetime`, `-lines`, `-info`, `-stat`, `-statd`, `-statw`, `-statm`, `staty`)| ![Pushes](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/push "Pushes of the Repo") |
+| `commit` | Number of commits (`-date`, `time`, `-datetime`, `-lines`, `-info`, `-stat`, `-statd`, `-statw`, `-statm`, `staty`)| ![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commit "Commits of the Repo") |
 | `lines` | Lines of code (`-added`, `-deleted`) | ![Lines](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/lines "Lines All") |
 | `milestones` | Repo milestones (`-open`, `-closed`, `-all`) | ![Milestones](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/milestones-all "Milestones All") |
 | `release` | Latest release | ![Latest Release](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/release "Latest Release") |
