@@ -66,7 +66,7 @@ You can use special placeholders for flexibility:
 | `watchers_all` | Watchers across all repos | ![Watchers All](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/watchers_all "Watchers All") |
 | `repos_count` | Public repos count | ![Repos Count](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/repos_count "Repos Count") |
 | `prs` | Pull requests (`-all`, `-merged`, `-mergedall`) | ![PRs](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/prs-merged "PRs Merged") |
-| `successrate` | PR merge success rate (`-all` for all repos) | ![Success Rate](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/successrate-all "Success Rate All") |
+| `successrate` | PR merge success rate (`-all` for all repos) | ![Success Rate](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/successrate "Success Rate All") |
 | `subscribers` | Subscribers (`-all` for all repos) | ![Subscribers](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/subscribers-all "Subscribers All") |
 | `branches` | Branch count (`-all` for all repos) | ![Branches](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/branches-all "Branches All") |
 | `files` | Files count (`-all` for all repos) | ![Files](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/files-all "Files All") |
