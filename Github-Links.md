@@ -56,8 +56,8 @@ You can use special placeholders for flexibility:
 | `created_at` | Repo creation date | <img src="https://mini-badges.rondevhub.de/icon/*/2024--08--25/flat/Created" alt="Repo Created Date" title="Repo Created"> |
 | `size` | Repo size in KB | <img src="https://mini-badges.rondevhub.de/icon/*/154_kb/flat/Size" alt="Repo Size" title="Repo Size"> |
 | `size_all` | Total repo sizes (all repos) | <img src="https://mini-badges.rondevhub.de/icon/*/4.5k_kb/flat/Size_(All)" alt="Repo Size All" title="Size All"> |
-| `push` | Number of pushes (`-date`, `time`, `-datetime`, `-lines`, `-info`, `-stat`, `-statd`, `-statw`, `-statm`, `staty`)| ![Pushes](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/push "Pushes of the Repo") |
-| `commit` | Number of commits (`-date`, `time`, `-datetime`, `-lines`, `-info`, `-stat`, `-statd`, `-statw`, `-statm`, `staty`)| ![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commit "Commits of the Repo") |
+| `push` | Date latest Push (`-time`, `-datetime`, `-lines`, `-info`)| ![Pushes](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/push "Pushes of the Repo") |
+| `commit` | Date latest Commit (`-time`, `-datetime`, `-lines`, `-info`)| ![Commits](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/commit "Commits of the Repo") |
 | `lines` | Lines of code (`-added`, `-deleted`) | ![Lines](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/lines "Lines All") |
 | `milestones` | Repo milestones (`-open`, `-closed`, `-all`) | ![Milestones](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/milestones-all "Milestones All") |
 | `release` | Latest release | ![Latest Release](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/release "Latest Release") |
