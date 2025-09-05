@@ -31,10 +31,10 @@
 ---
 
 ## 🔄 (GitHub) Badges
-- [🐙 GitHub Badge](Github-Links)  
-- [🔹 URL Structure](Github-Links#-url-structure)  
-- [⚙️ URL Input](Github-Links#-url-input)  
-- [🪄 Metrics](Github-Links#-metrics)  
+- [🐙 GitHub Badge](Github-Links#dynamic-github-badges)  
+- [🔹 URL Pattern](Github-Links#url-structure)  
+- [⚙️ URL Input](Github-Links#url-input)  
+- [📊 Metrics](Github-Links#metrics)  
 
 ---
 
