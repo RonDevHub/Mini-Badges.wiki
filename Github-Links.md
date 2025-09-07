@@ -72,8 +72,8 @@ You can use special placeholders for flexibility:
 | `files` | Files count (`-all` for all repos) | ![Files](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/files-all "Files All") |
 | `projects` | Projects count (`-all` for all repos) | ![Projects](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/projects-all "Projects All") |
 | `tags` | Tags count (`-all` for all repos) | ![Tags](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/tags-all "Tags All") |
-| `follower` | Followers (`-name` last follower name) | ![Followers](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/follower-name "Last Follower Name") |
-| `following` | Following (`-name` last following) | ![Following](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/following-name "Last Following Name") |
+| `follower` | Followers  | ![Followers](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/follower "Follower") |
+| `following` | Following | ![Following](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/following "Following ") |
 | `checkversion@` | Check if given version is up-to-date | ![Version Check](https://mini-badges.rondevhub.de/icon/*/✅/flat/Version_Check "Version OK") |
 | `gists` | Gists stats (`-date`, `-forks`, `-list1`, `-listall`) | ![Gists](https://mini-badges.rondevhub.de/static/Gists/66 "All Gists") |
 
