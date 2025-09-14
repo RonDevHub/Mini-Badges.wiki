@@ -48,7 +48,7 @@ You can use special placeholders for flexibility:
 | `license` | License of the repository | <img src="https://mini-badges.rondevhub.de/icon/*/MIT/flat/License" alt="License MIT" title="MIT License"> |
 | `forks` | Number of forks (`-all` = all repos) | <br>![Forks](https://mini-badges.rondevhub.de/icon/*/6/flat/Forks "Forks Repo")<br>![Forks All](https://mini-badges.rondevhub.de/icon/*/256/flat/Forks_(All) "Forks All") |
 | `downloads` | Number of downloads (`-latest` latest release, `-all` across all repos) | <br>![Downloads](https://mini-badges.rondevhub.de/icon/*/698/flat/Downloads "Downloads")<br>![Downloads Latest](https://mini-badges.rondevhub.de/icon/*/254/flat/Downloads_Latest_Release "Downloads Latest Release")<br>![Downloads All](https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Downloads_(All) "Downloads All") |
-| `issues` | Issues of a repo | <img src="https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Issues" alt="Issues Repo" title="Issues"> |
+| `issues` | Issues of a repo (`-open` open issues, `-closed` closed issues)| <img src="https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Issues" alt="Issues Repo" title="Issues"> |
 | `issues_all` | Issues across all repos | <img src="https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Issues_(All)" alt="Issues All" title="All Issues"> |
 | `top_language` | Main language of the repo | <img src="https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/top_language" alt="Top Language PHP" title="Top Language"> |
 | `top_language_count-2` | Top 2 languages of the repo (default = 1) | <img src="https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/top_language_count-2" alt="Top 2 Languages" title="Top Languages"> |
