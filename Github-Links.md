@@ -76,9 +76,11 @@ You can use special placeholders for flexibility:
 | `following` | Following | ![Following](https://mini-badges.rondevhub.de/github/RonDevHub/Mini-Badges/following "Following ") |
 | `checkversion@` | Check if given version is up-to-date | ![Version Check](https://mini-badges.rondevhub.de/icon/*/✅/flat/Version_Check "Version OK") |
 | `gists` | Gists stats (`-date`, `-forks`, `-list1`, `-listall`) | ![Gists](https://mini-badges.rondevhub.de/static/Gists/66 "All Gists") |
-| `sponsors` | Shows the number of sponsors (API only) | ![Sponsors](https://mini-badges.rondevhub.de/static/Sponsors/6 "Sponsors") |
+| `sponsors` | Shows the number of sponsors *(API only)* | ![Sponsors](https://mini-badges.rondevhub.de/static/Sponsors/6 "Sponsors") |
 | `commits` | Output all commits of a repo (`@branchname`, `-all`, `-last`, `-last-info`) |   |
-
+| `codesize` | Code size of a repo (`-all`) *(only the default branch)* |  |
+| **Profil** |  |  |
+| `name` | Your Profil Name |  |
 
 ---
 
