@@ -80,7 +80,7 @@ You can use special placeholders for flexibility:
 | `commits` | Output all commits of a repo (`@branchname`, `-all`, `-last`, `-last-info`) |   |
 | `codesize` | Code size of a repo (`-all`) *(only the default branch)* |  |
 | **Profil** |  |  |
-| `name` | Your Profil Name |  |
+| `name` | Displays the profile name | ![Name](https://mini-badges.rondevhub.de/static/Hello,_my_name_is/RonDevHub "Name")  |
 
 ---
 
