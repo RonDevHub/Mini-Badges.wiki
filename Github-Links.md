@@ -79,8 +79,11 @@ You can use special placeholders for flexibility:
 | `sponsors` | Shows the number of sponsors *(API only)* | ![Sponsors](https://mini-badges.rondevhub.de/static/Sponsors/6 "Sponsors") |
 | `commits` | Output all commits of a repo (`@branchname`, `-all`, `-last`, `-last-info`) |   |
 | `codesize` | Code size of a repo (`-all`) *(only the default branch)* |  |
-| **Profil** |  |  |
+| **Profil** | *(API only)* |  |
 | `name` | Displays the profile name | ![Name](https://mini-badges.rondevhub.de/static/Hello,_my_name_is/RonDevHub "Name")  |
+| `company` | Displays your Company | ![Company](https://mini-badges.rondevhub.de/static/Company/RonDevHub "Company")  |
+| `location` | Displays your Location | ![Location](https://mini-badges.rondevhub.de/static/I'm_from/Somewhere_in_the_matrix_🌌 "Location")  |
+| `status` | Displays your Status | ![Status](https://mini-badges.rondevhub.de/static/Status/I'm_working_on_the_badges "Status")  |
 
 ---
 
