@@ -84,7 +84,8 @@ You can use special placeholders for flexibility:
 | `company` | Displays your Company | ![Company](https://mini-badges.rondevhub.de/static/Company/RonDevHub "Company")  |
 | `location` | Displays your Location | ![Location](https://mini-badges.rondevhub.de/static/I'm_from/Somewhere_in_the_matrix_🌌 "Location")  |
 | `status` | Displays your Status | ![Status](https://mini-badges.rondevhub.de/static/Status/I'm_working_on_the_badges "Status")  |
-| `createdAt` | Display date of account creation (`-size`) | ![Status](https://mini-badges.rondevhub.de/static/Account_created/2024--08--14 "Status")  |
+| `createdAt` | Display date of account creation (`-size`) | ![createdAt](https://mini-badges.rondevhub.de/static/Account_created/2024--08--14 "createdAt")  |
+| `updatedAt` | Display date of account updated (`-size`) | ![updatedAt](https://mini-badges.rondevhub.de/static/Account_updated/2025--09--10 "updatedAt")  |
 
 ---
 
