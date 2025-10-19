@@ -1,4 +1,4 @@
-## 📚 Mini-Badges Wiki
+##  Mini-Badges Wiki
 
 ## 🏠 Basics
 - [🏡 Home](Home)  
