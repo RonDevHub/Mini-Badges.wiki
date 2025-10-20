@@ -1,6 +1,6 @@
 # Codeberg
 
-Dynamic badges fetch live data from [**:codeberg: Codeberg**](https://codeberg.org/) and display it as a badge.
+Dynamic badges fetch live data from [**:codeberg: Codeberg**](https://codeberg.org/) and display it as a badge.<br>
 They support metrics like stars ⭐, forks 🍴, downloads ⬇️, commits 📊, and more.
 > **⚠️ Note**  
 > This package does **not** include icons.  
