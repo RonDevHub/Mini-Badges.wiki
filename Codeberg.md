@@ -24,7 +24,7 @@ They support metrics like stars ⭐, forks 🍴, downloads ⬇️, commits 📊,
 | `size`| Code size of a repo (`-all`) (only the default branch) | ![Size](https://mini-badges.rondevhub.de/icon/*/283_kb/flat/Size "Size")|
 | `watchers`| Repo watchers (`-all`) | ![Watchers](https://mini-badges.rondevhub.de/icon/*/28/flat/Watchers "Watchers")|
 | `branch-default` | Default Branch of the repo | ![Branch](https://mini-badges.rondevhub.de/icon/*/main/flat/Branch "Branch") |
-| `release` | Latest release (´-tag`) | ![Latest release](https://mini-badges.rondevhub.de/icon/*/v.2.0/flat/Latest_release "Latest release") |
+| `release` | Latest release (`-tag`) | ![Latest release](https://mini-badges.rondevhub.de/icon/*/v.2.0/flat/Latest_release "Latest release") |
 | `releases` | Number of releases (`-all`) | ![Releases](https://mini-badges.rondevhub.de/icon/*/5/flat/Releases "Releases") |
 | `release@` **¹**| Check if given version is up-to-date<br>¹Example: `release@v.1.1.0-stable`| ![Check Release](https://mini-badges.rondevhub.de/codeberg/RonDevHub/Mini-Badges/release@v1.1.0-stable "Check Release") |
 | `lastcommit`| Output all commits (`-info`, `-infos`) | ![Last commit](https://mini-badges.rondevhub.de/icon/*/19.10.2025_17:25/flat/Last_commit "Last commit") |
