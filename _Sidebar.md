@@ -1,40 +1,47 @@
 ##  Mini-Badges Wiki
 
-## 🏠 Basics
-- [🏡 Home](Home)  
-- [⚙️ Installation](Installation)  
-- [🎨 Styles](Styles)  
+## Basics
+- [Home](Home)  
+- [Installation](Installation)  
+- [Styles](Styles)  
 
 ---
 
-## 🏷️ Static Badges
-- [🏷️ Overview](Statics#-static-badges)  
-- [🔹 URL Pattern](Statics#-url-pattern)  
-- [🎨 Styles](Statics#-styles)  
-- [⚙️ URL Encoding](Statics#-url-encoding-and-special-characters)  
-- [✅ Quick Summary](Statics#-quick-summary)  
-- [🖼️ Showcase](Statics#-showcase)  
-- [📑 Cheat Sheet](Statics#-cheat-sheet)  
+## Static Badges
+- [Overview](Statics#-static-badges)  
+- [URL Pattern](Statics#-url-pattern)  
+- [Styles](Statics#-styles)  
+- [URL Encoding](Statics#-url-encoding-and-special-characters)  
+- [Quick Summary](Statics#-quick-summary)  
+- [Showcase](Statics#-showcase)  
+- [Cheat Sheet](Statics#-cheat-sheet)  
 
 ---
 
-## 🖼️ Icon Badges
-- [🖼️ Overview](Icons#-icon-badges)  
-- [🔹 URL Pattern](Icons#-url-pattern)  
-- [📋 Examples](Icons#-examples)  
-- [🎨 Styles](Icons#-styles)  
-- [⚙️ URL Encoding](Icons#-url-encoding-and-special-characters)  
-- [✅ Quick Summary](Icons#-quick-summary)  
-- [🖼️ Showcase](Icons#-showcase)  
-- [📑 Cheat Sheet](Icons#-cheat-sheet)  
+## Icon Badges
+- [Overview](Icons#-icon-badges)  
+- [URL Pattern](Icons#-url-pattern)  
+- [Examples](Icons#-examples)  
+- [Styles](Icons#-styles)  
+- [URL Encoding](Icons#-url-encoding-and-special-characters)  
+- [Quick Summary](Icons#-quick-summary)  
+- [Showcase](Icons#-showcase)  
+- [Cheat Sheet](Icons#-cheat-sheet)  
 
 ---
 
-## 🔄 (GitHub) Badges
-- [🐙 GitHub Badge](Github-Links#dynamic-github-badges)  
-- [🔹 URL Pattern](Github-Links#url-structure)  
-- [⚙️ URL Input](Github-Links#url-input)  
-- [📊 Metrics](Github-Links#metrics)  
+## GitHub Badges
+- [GitHub Badge](Github-Links#dynamic-github-badges)  
+- [URL Pattern](Github-Links#url-structure)  
+- [URL Input](Github-Links#url-input)  
+- [Metrics](Github-Links#metrics)  
+
+---
+
+## Codeberg Badges
+- [URL Pattern](Codeberg#url-structure)
+- [URL Input](Codeberg#url-input)
+- [Metrics](Codeberg#metrics)
 
 ---
 
