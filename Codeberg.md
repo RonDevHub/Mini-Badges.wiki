@@ -20,3 +20,4 @@ They support metrics like stars ⭐, forks 🍴, downloads ⬇️, commits 📊,
 | `forks` | Number of forks (`-all` = all repos) | ![Forks](https://mini-badges.rondevhub.de/icon/*/6/flat/Forks "Forks Repo") |
 | `downloads` | Number of downloads (`-latest` latest release, `-all` across all repos) | ![Downloads](https://mini-badges.rondevhub.de/icon/*/698/flat/Downloads "Downloads") |
 | `issues` | Issues of a repo (`-open` open issues, `-closed` closed issues, <br>`-all` all issues, `-allopen` all open issues, `-allclosed` all closed issues )| <img src="https://mini-badges.rondevhub.de/icon/*/2.4k/flat/Issues" alt="Issues Repo" title="Issues"> |
+| `prs`| Pull requests (`-open`,  `-closed`, `-all`, `-allopen`, `-allclosed`)| ![Pull requests](https://mini-badges.rondevhub.de/icon/*/25/flat/All_PRs "Pull requests")|
