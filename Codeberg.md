@@ -1,10 +1,33 @@
-# :codeberg: Codeberg
+# Codeberg
 
-Dynamic badges fetch live data from [**Codeberg**](https://codeberg.org/) and display it as a badge.
+Dynamic badges fetch live data from [**:codeberg: Codeberg**](https://codeberg.org/) and display it as a badge.
 They support metrics like stars ⭐, forks 🍴, downloads ⬇️, commits 📊, and more.
+> **⚠️ Note**  
+> This package does **not** include icons.  
+> Place your own SVGs (with `fill="currentColor"`) in `icons/`, e.g. `icons/star.svg`.  
+> Then reference them with `/star/`.
 
 ---
-## 📊 Metrics
+
+## URL Structure
+`/codeberg/{owner}/{repo}/{metric}/{style}/{icon}-{iconColor}/{lang}/{backgroundColorMessage}-{textColorMessage}/{backgroundLabelColor}-{textColorLabel}`
+
+| Example URL | Rendered Badge |
+| ----------- | -------------- |
+| `/codeberg/{owner}/{repo}/forks/flat/codefork-white/de/green-black/146eb4-white` | <img src="https://mini-badges.rondevhub.de/icon/codefork-white/1k-green-black/flat/Forks-146eb4-white" alt="Codeberg Forks Example" title="Forks Example"> |
+
+---
+
+## URL Input
+
+You can use special placeholders for flexibility:
+
+| Input | Output | Example URL | Badge |
+| ----- | ------ | ----------- | ----- |
+| Star (asterisk) `*` | Placeholder for default value | `/codeberg/{owner}/{repo}/forks/flat/codefork-white/*/green-black/*-white` | <img src="https://mini-badges.rondevhub.de/icon/codefork-white/1k-green-black/flat/Forks-*-white" alt="Forks Default Placeholder" title="Forks Default"> |
+
+---
+## Metrics
 
 > ⚠️ The following previews are **demo outputs** only.  
 > Real values are generated dynamically from :codeberg: **Codeberg**.
@@ -38,3 +61,7 @@ They support metrics like stars ⭐, forks 🍴, downloads ⬇️, commits 📊,
 | `followers`| Displays your followers| ![Followers](https://mini-badges.rondevhub.de/icon/*/12/flat/Followers "Followers")|
 | `following`| Display your followings| ![Following](https://mini-badges.rondevhub.de/icon/*/24/flat/Following "Following")|
 | `stars-give`| Number of stars you have given | ![Stars give](https://mini-badges.rondevhub.de/icon/*/5/flat/Stars_awarded "Stars give")|
+
+---
+
+✨ With these dynamic [**Codeberg**](https://codeberg.org/) badges, you can **visualize real-time [**Codeberg**](https://codeberg.org/) repository statistics** directly in your README files.
