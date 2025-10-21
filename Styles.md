@@ -1,6 +1,6 @@
-Badge-Styles
+### Badge-Styles
 
-| Name| Beispiel|
+| Style | Example |
 | :--- | :--- |
 | `flat` | ![flat](https://mini-badges.rondevhub.de/static/style/flat/flat)|
 | `flat-square` | ![flat-square](https://mini-badges.rondevhub.de/static/style/flat--square/flat-square) |
