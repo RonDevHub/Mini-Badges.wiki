@@ -1,11 +1,11 @@
-# 🏷️ Static Badges
+# Static Badges
 
 Static badges are the simplest type of badges you can generate with this system.  
 They don't require any external API requests (like GitHub) and are fully customizable through URL parameters.
 
 ---
 
-## 🔹 URL Pattern 
+## URL Pattern 
 `static/{label}-{labelBgColor}-{labelTextColor}/{message}-{msgBgColor}-{msgTextColor}/{style}`
 - **`{label}`** → Text on the **left** side (label).
 - **`{labelBgColor}`** → Background color for the **label** (hex without `#`).
@@ -17,21 +17,21 @@ They don't require any external API requests (like GitHub) and are fully customi
 
 ---
 
-## 📋 Examples
+## Examples
 
 ### Basic Static Badge
-`static/Hello-555-fff/World-0B7DBE-fff/flat`
+`static/Hello/World`
 
-➡️ Result: 
+Result: 
 
-![Basic](https://mini-badges.rondevhub.de/static/Hello-555-fff/World-0B7DBE-fff/flat)
+![Basic](https://mini-badges.rondevhub.de/static/Hello/World)
 
 ---
 
 ### With Custom Colors
 `static/Custom-ff6600-fff/Badge-333333-fff/flat-square`
 
-➡️ Result: 
+Result: 
 
 ![Custom](https://mini-badges.rondevhub.de/static/Custom-ff6600-fff/Badge-333333-fff/flat-square)
 
@@ -40,13 +40,13 @@ They don't require any external API requests (like GitHub) and are fully customi
 ### Fun Example with Emoji ❤️
 `static/I❤️-000000-fff/PHP-3a6e8f-fff/round`
 
-➡️ Result: 
+Result: 
 
 ![Emoji](https://mini-badges.rondevhub.de/static/I❤️-000000-fff/PHP-3a6e8f-fff/round)
 
 ---
 
-## 🎨 Styles
+## Styles
 
 You can choose between different badge styles, similar to **Shields.io**.
 
@@ -57,10 +57,15 @@ You can choose between different badge styles, similar to **Shields.io**.
 | `plastic` | ![plastic](https://mini-badges.rondevhub.de/static/Style-555-fff/plastic-0B7DBE-fff/plastic) |
 | `round` | ![round](https://mini-badges.rondevhub.de/static/Style-555-fff/round-0B7DBE-fff/round) |
 | `for-the-badge` | ![for-the-badge](https://mini-badges.rondevhub.de/static/Style-555-fff/for-the-badge-0B7DBE-fff/for-the-badge) |
+| `classic`| ![flat-square](https://mini-badges.rondevhub.de/static/style/classic/classic) |
+| `social`| ![flat-square](https://mini-badges.rondevhub.de/static/style/social/social) |
+| `minimalist`| ![flat-square](https://mini-badges.rondevhub.de/static/style/minimalist/minimalist) |
+| `pill`| ![flat-square](https://mini-badges.rondevhub.de/static/style/pill/pill) |
+
 
 ---
 
-## ⚙️ URL Encoding and Special Characters
+## URL Encoding and Special Characters
 
 - Use `_` (underscore) to represent a **space**:  
   `static/Hello_World-555-fff/Badge-0B7DBE-fff/flat`  
@@ -79,7 +84,7 @@ Example:
 
 ---
 
-## ✅ Quick Summary
+## Quick Summary
 
 - **Lightweight**: No external API needed.  
 - **Customizable**: Colors, styles, text, even emojis.  
@@ -88,7 +93,7 @@ Example:
 
 ---
 
-## 🖼️ Showcase
+## Showcase
 
 Here are some example static badges you can directly test:
 
@@ -103,7 +108,7 @@ Here are some example static badges you can directly test:
 
 ---
 
-## 📑 Cheat Sheet
+## Cheat Sheet
 
 | Parameter | Description | Example |
 |-----------|-------------|---------|
@@ -115,7 +120,7 @@ Here are some example static badges you can directly test:
 | `{msgTextColor}` | Message text color | `fff` |
 | `{style}` | Badge style | `flat` |
 
-➡️ Example: 
+Example: 
 `static/Hello-555-fff/World-0B7DBE-fff/flat`
 
 ---
