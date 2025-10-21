@@ -19,14 +19,14 @@
 ---
 
 ## Icon Badges
-- [Overview](Icons#-icon-badges)  
-- [URL Pattern](Icons#-url-pattern)  
-- [Examples](Icons#-examples)  
-- [Styles](Icons#-styles)  
-- [URL Encoding](Icons#-url-encoding-and-special-characters)  
-- [Quick Summary](Icons#-quick-summary)  
-- [Showcase](Icons#-showcase)  
-- [Cheat Sheet](Icons#-cheat-sheet)  
+- [Overview](Icons#icon-badges)  
+- [URL Pattern](Icons#url-pattern)  
+- [Examples](Icons#examples)  
+- [Styles](Icons#styles)  
+- [URL Encoding](Icons#url-encoding-and-special-characters)  
+- [Quick Summary](Icons#quick-summary)  
+- [Showcase](Icons#showcase)  
+- [Cheat Sheet](Icons#cheat-sheet)  
 
 ---
 
