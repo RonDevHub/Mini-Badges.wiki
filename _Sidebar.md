@@ -2,7 +2,8 @@
 
 ## Basics
 - [Home](Home)  
-- [Installation](Installation)  
+- [Installation](Installation) 
+- [Settings](Settings)  
 - [Styles](Styles)  
 
 ---
