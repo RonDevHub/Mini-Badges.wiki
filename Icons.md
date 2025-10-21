@@ -1,11 +1,11 @@
-# 🖼️ Icon Badges
+# Icon Badges
 
 Icon badges extend **static badges** by allowing you to include an **SVG icon** on the left side.  
 They are fully customizable with colors, styles, and text – just like static badges.
 
 ---
 
-## 🔹 URL Pattern
+## URL Pattern
 `icon/{icon}-{iconColor}/{message}-{msgBgColor}-{msgTextColor}/{style}/{label}-{labelBgColor}-{labelTextColor}`
 
 - **`{icon}`** → Name of an SVG in `icons/` (without `.svg`).
@@ -20,12 +20,12 @@ They are fully customizable with colors, styles, and text – just like static b
 
 ---
 
-## 📋 Examples
+## Examples
 
 ### Basic Badge with Icon
 `icon/github-gray/Repo-000000-fff/flat`
 
-➡️ Result:  
+Result:  
 
 ![Basic Icon](https://mini-badges.rondevhub.de/icon/github-gray/Repo-000000-fff/flat)
 
@@ -34,7 +34,7 @@ They are fully customizable with colors, styles, and text – just like static b
 ### With Label + Icon
 `icon/github-333/Source-0B7DBE-fff/flat/GitHub-555-fff`
 
-➡️ Result:  
+Result:  
 
 ![With Label](https://mini-badges.rondevhub.de/icon/github-333/Source-0B7DBE-fff/flat/GitHub-555-fff)
 
@@ -43,7 +43,7 @@ They are fully customizable with colors, styles, and text – just like static b
 ### Emoji as Text
 `icon/star-gold/👍-3a6e8f-*/round/Awesome-000-fff`
 
-➡️ Result: 
+Result: 
 
 ![Emoji](https://mini-badges.rondevhub.de/icon/star-gold/👍-3a6e8f-*/round/Awesome-000-fff)
 
@@ -52,13 +52,13 @@ They are fully customizable with colors, styles, and text – just like static b
 ### Fun Example with Heart ❤️
 `icon/heart-red/I❤️-000000-fff/for-the-badge/PHP-8892BF-fff`
 
-➡️ Result:  
+Result:  
 
 ![Heart Example](https://mini-badges.rondevhub.de/icon/hearts-red/I❤️-000000-fff/for-the-badge/PHP-8892BF-fff)
 
 ---
 
-## 🎨 Styles
+## Styles
 
 You can choose the same styles as for static badges:
 
@@ -69,10 +69,14 @@ You can choose the same styles as for static badges:
 | `plastic` | ![plastic](https://mini-badges.rondevhub.de/icon/github-gray/Github-000-fff/plastic) |
 | `round` | ![round](https://mini-badges.rondevhub.de/icon/github-gray/Github-000-fff/round) |
 | `for-the-badge` | ![for-the-badge](https://mini-badges.rondevhub.de/icon/github-gray/Github-000-fff/for-the-badge) |
+| `classic`| ![flat-square](https://mini-badges.rondevhub.de/static/style/classic/classic) |
+| `social`| ![flat-square](https://mini-badges.rondevhub.de/static/style/social/social) |
+| `minimalist`| ![flat-square](https://mini-badges.rondevhub.de/static/style/minimalist/minimalist) |
+| `pill`| ![flat-square](https://mini-badges.rondevhub.de/static/style/pill/pill) |
 
 ---
 
-## ⚙️ URL Encoding and Special Characters
+## URL Encoding and Special Characters
 
 - `_` (underscore) → **space**  
   `icon/github/Hello_World-0B7DBE-fff/flat` → **Hello World**
@@ -86,11 +90,11 @@ You can choose the same styles as for static badges:
 Example:  
 `icon/github-*/My__Repo-*-fff/flat/Awesome--Project-0B7DBE-fff`
 
-➡️ Becomes →  ![for-the-badge](https://mini-badges.rondevhub.de/icon/github-*/My__Repo-*-fff/flat/Awesome--Project-*-fff)
+Becomes →  ![for-the-badge](https://mini-badges.rondevhub.de/icon/github-*/My__Repo-*-fff/flat/Awesome--Project-*-fff)
 
 ---
 
-## ✅ Quick Summary
+## Quick Summary
 
 - **Extended Static Badges**: Same as static, but with icon support.  
 - **Customizable**: Colors, styles, icons, emojis.  
@@ -99,7 +103,7 @@ Example:
 
 ---
 
-## 🖼️ Showcase
+## Showcase
 
 Here are some ready-to-use icon badge examples:
 
@@ -114,7 +118,7 @@ Here are some ready-to-use icon badge examples:
 
 ---
 
-## 📑 Cheat Sheet
+## Cheat Sheet
 
 | Parameter | Description | Example |
 |-----------|-------------|---------|
@@ -128,7 +132,7 @@ Here are some ready-to-use icon badge examples:
 | `{labelBgColor}` | Label background color | `555` |
 | `{labelTextColor}` | Label text color | `fff` |
 
-➡️ Example:  
+Example:  
 `icon/github-gray/Repo-0B7DBE-fff/flat/GitHub-555-fff`
 
 ---
