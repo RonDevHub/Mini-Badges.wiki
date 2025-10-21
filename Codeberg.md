@@ -35,8 +35,8 @@ You can use special placeholders for flexibility:
 | Metric | Description | Example Badge |
 | ------ | ------------ | --------------- |
 | `name` | Name of the Repo | ![Name](https://mini-badges.rondevhub.de/icon/*/Mini--Badges/flat/Name "Name") |
-| `created-at`| Repo created date | ![Created](https://mini-badges.rondevhub.de/icon/*/06.09.2025/flat/Created "Created") |
-| `updated-at`| Date of the last update | ![Last update](https://mini-badges.rondevhub.de/icon/*/19.10.2025_17:25/flat/Last_update "Last update") |
+| `created-at`| Repo created date (`-since`) | ![Created](https://mini-badges.rondevhub.de/icon/*/06.09.2025/flat/Created "Created") |
+| `updated-at`| Date of the last update (`-since`)| ![Last update](https://mini-badges.rondevhub.de/icon/*/19.10.2025_17:25/flat/Last_update "Last update") |
 | `stars` | Number of stars of the repo (`-all` = all public repos) | ![Stars](https://mini-badges.rondevhub.de/icon/*/28/flat/Stars "Stars") |
 | `language` | Language of the repo | ![Language](https://mini-badges.rondevhub.de/icon/*/PHP/flat/Language "Language") |
 | `license` | License of the repository | <img src="https://mini-badges.rondevhub.de/icon/*/MIT/flat/License" alt="License MIT" title="MIT License"> |
@@ -57,7 +57,7 @@ You can use special placeholders for flexibility:
 | **Profil infos** | | |
 | `username` | Displays the profile name | ![Name](https://mini-badges.rondevhub.de/icon/*/RonDevHub/flat/Hello,_my_name_is "Name") |
 | `location` | Displays your Location | ![Location](https://mini-badges.rondevhub.de/icon/*/Germany/flat/I`m_from "Location") |
-| `created` | Display date of account creation | ![Created](https://mini-badges.rondevhub.de/icon/*/28.08.2025_15:33/flat/Created "Created") |
+| `register` | Display date of account creation (`-since`) | ![Created](https://mini-badges.rondevhub.de/icon/*/28.08.2025_15:33/flat/Created "Created") |
 | `followers`| Displays your followers| ![Followers](https://mini-badges.rondevhub.de/icon/*/12/flat/Followers "Followers")|
 | `following`| Display your followings| ![Following](https://mini-badges.rondevhub.de/icon/*/24/flat/Following "Following")|
 | `stars-give`| Number of stars you have given | ![Stars give](https://mini-badges.rondevhub.de/icon/*/5/flat/Stars_awarded "Stars give")|
