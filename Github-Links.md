@@ -1,7 +1,7 @@
-# 🔄 Dynamic GitHub Badges
+# Dynamic GitHub Badges
 
 Dynamic badges fetch **live data from GitHub** and display it as a badge.  
-They support metrics like stars ⭐, forks 🍴, downloads ⬇️, commits 📊, and more.
+They support metrics like stars, forks, downloads, commits, and more.
 
 > **⚠️ Note**  
 > This package does **not** include icons.  
@@ -10,7 +10,7 @@ They support metrics like stars ⭐, forks 🍴, downloads ⬇️, commits 📊,
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 - [URL Structure](#url-structure)
 - [URL Input](#url-input)
@@ -18,7 +18,7 @@ They support metrics like stars ⭐, forks 🍴, downloads ⬇️, commits 📊,
 
 ---
 
-## 🔹 URL Structure
+## URL Structure
 `/github/{owner}/{repo}/{metric}/{style}/{icon}-{iconColor}/{lang}/{backgroundColorMessage}-{textColorMessage}/{backgroundLabelColor}-{textColorLabel}`
 
 | Example URL | Rendered Badge |
@@ -27,7 +27,7 @@ They support metrics like stars ⭐, forks 🍴, downloads ⬇️, commits 📊,
 
 ---
 
-## 🔹 URL Input
+## URL Input
 
 You can use special placeholders for flexibility:
 
@@ -37,7 +37,7 @@ You can use special placeholders for flexibility:
 
 ---
 
-## 📊 Metrics
+## Metrics
 
 > ⚠️ The following previews are **demo outputs** only.  
 > Real values are generated dynamically from GitHub.
