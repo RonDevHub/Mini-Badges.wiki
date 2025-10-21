@@ -8,13 +8,13 @@
 ---
 
 ## Static Badges
-- [Overview](Statics#-static-badges)  
-- [URL Pattern](Statics#-url-pattern)  
-- [Styles](Statics#-styles)  
-- [URL Encoding](Statics#-url-encoding-and-special-characters)  
-- [Quick Summary](Statics#-quick-summary)  
-- [Showcase](Statics#-showcase)  
-- [Cheat Sheet](Statics#-cheat-sheet)  
+- [Overview](Statics#static-badges)  
+- [URL Pattern](Statics#url-pattern)  
+- [Styles](Statics#styles)  
+- [URL Encoding](Statics#url-encoding-and-special-characters)  
+- [Quick Summary](Statics#quick-summary)  
+- [Showcase](Statics#showcase)  
+- [Cheat Sheet](Statics#cheat-sheet)  
 
 ---
 
