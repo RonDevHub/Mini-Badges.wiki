@@ -21,8 +21,8 @@ They support metrics like stars, forks, downloads, commits, and more.
 ## URL Structure
 `/github/{owner}/{repo}/{metric}/{style}/{icon}-{iconColor}/{lang}/{backgroundColorMessage}-{textColorMessage}/{backgroundLabelColor}-{textColorLabel}`
 
-| Example URL | Rendered Badge |
-| ----------- | -------------- |
+| Example URL                                                                    | Rendered Badge                                                                                                                                           |
+|--------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `/github/{owner}/{repo}/forks/flat/codefork-white/de/green-black/146eb4-white` | <img src="https://mini-badges.rondevhub.de/icon/codefork-white/1k-green-black/flat/Forks-146eb4-white" alt="GitHub Forks Example" title="Forks Example"> |
 
 ---
