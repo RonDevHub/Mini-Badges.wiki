@@ -27,7 +27,7 @@ They are fully customizable with colors, styles, and text – just like static b
 
 Result:  
 
-![Basic Icon](https://mini-badges.rondevhub.de/icon/github-gray/Repo-000000-fff/flat)
+![Basic Icon](https://mini-badges.rondev.de/icon/github-gray/Repo-000000-fff/flat)
 
 ---
 
@@ -36,7 +36,7 @@ Result:
 
 Result:  
 
-![With Label](https://mini-badges.rondevhub.de/icon/github-333/Source-0B7DBE-fff/flat/GitHub-555-fff)
+![With Label](https://mini-badges.rondev.de/icon/github-333/Source-0B7DBE-fff/flat/GitHub-555-fff)
 
 ---
 
@@ -45,7 +45,7 @@ Result:
 
 Result: 
 
-![Emoji](https://mini-badges.rondevhub.de/icon/star-gold/👍-3a6e8f-*/round/Awesome-000-fff)
+![Emoji](https://mini-badges.rondev.de/icon/star-gold/👍-3a6e8f-*/round/Awesome-000-fff)
 
 ---
 
@@ -54,7 +54,7 @@ Result:
 
 Result:  
 
-![Heart Example](https://mini-badges.rondevhub.de/icon/hearts-red/I❤️-000000-fff/for-the-badge/PHP-8892BF-fff)
+![Heart Example](https://mini-badges.rondev.de/icon/hearts-red/I❤️-000000-fff/for-the-badge/PHP-8892BF-fff)
 
 ---
 
@@ -90,7 +90,7 @@ You can choose the same styles as for static badges:
 Example:  
 `icon/github-*/My__Repo-*-fff/flat/Awesome--Project-0B7DBE-fff`
 
-Becomes →  ![for-the-badge](https://mini-badges.rondevhub.de/icon/github-*/My__Repo-*-fff/flat/Awesome--Project-*-fff)
+Becomes →  ![for-the-badge](https://mini-badges.rondev.de/icon/github-*/My__Repo-*-fff/flat/Awesome--Project-*-fff)
 
 ---
 
@@ -107,13 +107,13 @@ Becomes →  ![for-the-badge](https://mini-badges.rondevhub.de/icon/github-*/My_
 
 Here are some ready-to-use icon badge examples:
 
-- ![GitHub Repo](https://mini-badges.rondevhub.de/icon/github-333/Repo-0B7DBE-fff/flat)  
+- ![GitHub Repo](https://mini-badges.rondev.de/icon/github-333/Repo-0B7DBE-fff/flat)  
   `icon/github-333/Repo-0B7DBE-fff/flat`
 
-- ![Stars](https://mini-badges.rondevhub.de/icon/star-gold/Stars-555-fff/round/Project-0B7DBE-fff)  
+- ![Stars](https://mini-badges.rondev.de/icon/star-gold/Stars-555-fff/round/Project-0B7DBE-fff)  
   `icon/star-gold/Stars-555-fff/round/Project-0B7DBE-fff`
 
-- ![Love PHP](https://mini-badges.rondevhub.de/icon/heart-red/I❤️-000-fff/for-the-badge/PHP-8892BF-fff)  
+- ![Love PHP](https://mini-badges.rondev.de/icon/heart-red/I❤️-000-fff/for-the-badge/PHP-8892BF-fff)  
   `icon/heart-red/I❤️-000-fff/for-the-badge/PHP-8892BF-fff`
 
 ---
