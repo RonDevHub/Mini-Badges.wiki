@@ -24,7 +24,7 @@ They don't require any external API requests (like GitHub) and are fully customi
 
 Result: 
 
-![Basic](https://mini-badges.rondevhub.de/static/Hello/World)
+![Basic](https://mini-badges.rondev.de/static/Hello/World)
 
 ---
 
@@ -33,7 +33,7 @@ Result:
 
 Result: 
 
-![Custom](https://mini-badges.rondevhub.de/static/Custom-ff6600-fff/Badge-333333-fff/flat-square)
+![Custom](https://mini-badges.rondev.de/static/Custom-ff6600-fff/Badge-333333-fff/flat-square)
 
 ---
 
@@ -42,7 +42,7 @@ Result:
 
 Result: 
 
-![Emoji](https://mini-badges.rondevhub.de/static/I❤️-000000-fff/PHP-3a6e8f-fff/round)
+![Emoji](https://mini-badges.rondev.de/static/I❤️-000000-fff/PHP-3a6e8f-fff/round)
 
 ---
 
@@ -52,15 +52,15 @@ You can choose between different badge styles, similar to **Shields.io**.
 
 | Style | Example |
 | :---- | :------ |
-| `flat` | ![flat](https://mini-badges.rondevhub.de/static/Style-555-fff/flat-0B7DBE-fff/flat) |
-| `flat-square` | ![flat-square](https://mini-badges.rondevhub.de/static/Style-555-fff/flat-square-0B7DBE-fff/flat-square) |
-| `plastic` | ![plastic](https://mini-badges.rondevhub.de/static/Style-555-fff/plastic-0B7DBE-fff/plastic) |
-| `round` | ![round](https://mini-badges.rondevhub.de/static/Style-555-fff/round-0B7DBE-fff/round) |
-| `for-the-badge` | ![for-the-badge](https://mini-badges.rondevhub.de/static/Style-555-fff/for-the-badge-0B7DBE-fff/for-the-badge) |
-| `classic`| ![flat-square](https://mini-badges.rondevhub.de/static/style/classic/classic) |
-| `social`| ![flat-square](https://mini-badges.rondevhub.de/static/style/social/social) |
-| `minimalist`| ![flat-square](https://mini-badges.rondevhub.de/static/style/minimalist/minimalist) |
-| `pill`| ![flat-square](https://mini-badges.rondevhub.de/static/style/pill/pill) |
+| `flat` | ![flat](https://mini-badges.rondev.de/static/Style-555-fff/flat-0B7DBE-fff/flat) |
+| `flat-square` | ![flat-square](https://mini-badges.rondev.de/static/Style-555-fff/flat-square-0B7DBE-fff/flat-square) |
+| `plastic` | ![plastic](https://mini-badges.rondev.de/static/Style-555-fff/plastic-0B7DBE-fff/plastic) |
+| `round` | ![round](https://mini-badges.rondev.de/static/Style-555-fff/round-0B7DBE-fff/round) |
+| `for-the-badge` | ![for-the-badge](https://mini-badges.rondev.de/static/Style-555-fff/for-the-badge-0B7DBE-fff/for-the-badge) |
+| `classic`| ![flat-square](https://mini-badges.rondev.de/static/style/classic/classic) |
+| `social`| ![flat-square](https://mini-badges.rondev.de/static/style/social/social) |
+| `minimalist`| ![flat-square](https://mini-badges.rondev.de/static/style/minimalist/minimalist) |
+| `pill`| ![flat-square](https://mini-badges.rondev.de/static/style/pill/pill) |
 
 
 ---
@@ -97,13 +97,13 @@ Example:
 
 Here are some example static badges you can directly test:
 
-- ![PHP](https://mini-badges.rondevhub.de/static/Powered_by-777-fff/PHP-8892BF-fff/flat-square)  
+- ![PHP](https://mini-badges.rondev.de/static/Powered_by-777-fff/PHP-8892BF-fff/flat-square)  
   `static/Powered_by-777-fff/PHP-8892BF-fff/flat-square`
 
-- ![Version](https://mini-badges.rondevhub.de/static/Version-555-fff/1.0.0-0B7DBE-fff/for-the-badge)  
+- ![Version](https://mini-badges.rondev.de/static/Version-555-fff/1.0.0-0B7DBE-fff/for-the-badge)  
   `static/Version-555-fff/1.0.0-0B7DBE-fff/for-the-badge`
 
-- ![Custom](https://mini-badges.rondevhub.de/static/Open-2ecc71-fff/Source-34495e-fff/round)  
+- ![Custom](https://mini-badges.rondev.de/static/Open-2ecc71-fff/Source-34495e-fff/round)  
   `static/Open-2ecc71-fff/Source-34495e-fff/round`
 
 ---
